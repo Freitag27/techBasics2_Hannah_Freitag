@@ -1,5 +1,5 @@
 ## Week 8
-This week I have decided on what to do for my final project! In class, we looked at different projects of students, as well as other inspirations. 
+This week I have decided on what to do for my final project! I want to build a CO2 measuring device! In class, we looked at different projects of students, as well as other inspirations. 
 We also worked with python and arduino. 
 
 ### Serial Communication: 
